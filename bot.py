@@ -6,7 +6,8 @@
 3. Writes REPORT.md (to read), POSTS.md (Facebook, Instagram and email drafts),
    data/drops.csv (spreadsheet) and data/drops.json (for an app).
 
-Needs the TICKETMASTER_API_KEY environment variable. Uses only Python's standard library.
+Needs the TICKETMASTER_API_KEY environment variable to look up tickets; without it, only
+the artist list is updated. Uses only Python's standard library.
 """
 import csv
 import html
@@ -309,6 +310,16 @@ def write_report(artists, rows, notes):
     (ROOT / "REPORT.md").write_text("\n".join(out), encoding="utf-8")
 
 
+def write_waiting_report(artists, notes):
+    out = ["# Ticket drops", "", f"Updated {nice(NOW.isoformat())}.", "",
+           "**Ticket sales are not being checked yet.** The bot is waiting for its Ticketmaster key "
+           "(steps 1 and 2 in [README.md](README.md)).", ""]
+    out += [f"> ⚠️ {n}" for n in notes] + ([""] if notes else [])
+    out += [f"## Artists it will track: {len(artists)}", "", "| Artist | List |", "|---|---|"]
+    out += [f"| {cell(a['name'])} | {' + '.join(a['lists'])} |" for a in artists]
+    (ROOT / "REPORT.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
 def week_drops(artists, rows):
     """The coming week's sales, one line per artist and sale time, biggest artists first."""
     order = {a["name"]: i for i, a in enumerate(artists)}
@@ -355,8 +366,6 @@ def safe(value):
 
 
 def main():
-    if not API_KEY:
-        raise SystemExit("TICKETMASTER_API_KEY is missing. See step 1 and 2 in README.md.")
     DATA.mkdir(exist_ok=True)
     lists_file, drops_file = DATA / "artist_lists.json", DATA / "drops.json"
     saved = json.loads(lists_file.read_text(encoding="utf-8")) if lists_file.exists() else {}
@@ -365,6 +374,12 @@ def main():
     hot = load_list("Billboard Hot 100", HOT100_URL, parse_hot100, 90, saved, notes)
     artists = build_artists(top, hot)
     print(f"{len(artists)} artists after removing duplicates")
+
+    if not API_KEY:                                # no key yet: keep the artist list fresh, skip tickets
+        lists_file.write_text(json.dumps(saved, ensure_ascii=False, indent=1), encoding="utf-8")
+        write_waiting_report(artists, notes)
+        print("No TICKETMASTER_API_KEY yet, so ticket sales were not checked. See README.md.")
+        return
 
     rows, failed = [], []
     for a in artists:
