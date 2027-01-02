@@ -1,6 +1,6 @@
 # Ticket drops
 
-Updated Fri Jan 1, 2027 2:46 PM PST.
+Updated Sat Jan 2, 2027 4:19 AM PST.
 
 **Ticket sales are not being checked yet.** The bot is waiting for its Ticketmaster key (steps 1 and 2 in [README.md](README.md)).
 
@@ -26,88 +26,88 @@ Updated Fri Jan 1, 2027 2:46 PM PST.
 | SZA | Top 100 + Hot 100 |
 | Olivia Rodrigo | Top 100 + Hot 100 |
 | Shakira | Top 100 |
-| Michael Jackson | Top 100 |
 | David Guetta | Top 100 |
+| Michael Jackson | Top 100 |
 | Elton John | Top 100 + Hot 100 |
-| Kelly Clarkson | Top 100 + Hot 100 |
-| Tame Impala | Top 100 + Hot 100 |
-| Michael Bublé | Top 100 + Hot 100 |
-| Lana Del Rey | Top 100 + Hot 100 |
-| Billie Eilish | Top 100 |
 | Pitbull | Top 100 |
+| Tame Impala | Top 100 + Hot 100 |
+| Kelly Clarkson | Top 100 + Hot 100 |
+| Lana Del Rey | Top 100 + Hot 100 |
+| Michael Bublé | Top 100 + Hot 100 |
 | Maroon 5 | Top 100 |
-| Eminem | Top 100 |
+| Billie Eilish | Top 100 |
 | Dua Lipa | Top 100 |
+| Eminem | Top 100 |
 | KAROL G | Top 100 + Hot 100 |
 | J Balvin | Top 100 |
 | Kanye West | Top 100 |
-| Grand Theft Auto VI | Top 100 |
-| Kendrick Lamar | Top 100 + Hot 100 |
-| Brenda Lee | Top 100 + Hot 100 |
 | Calvin Harris | Top 100 |
+| Kendrick Lamar | Top 100 + Hot 100 |
+| Grand Theft Auto VI | Top 100 |
 | Daddy Yankee | Top 100 |
 | Britney Spears | Top 100 |
+| Brenda Lee | Top 100 + Hot 100 |
 | Sabrina Carpenter | Top 100 |
 | Travis Scott | Top 100 |
 | Queen | Top 100 |
-| Frank Sinatra | Top 100 + Hot 100 |
 | Harry Styles | Top 100 + Hot 100 |
 | Olivia Dean | Top 100 + Hot 100 |
-| Bobby Helms | Top 100 + Hot 100 |
+| Frank Sinatra | Top 100 + Hot 100 |
 | Black Eyed Peas | Top 100 |
+| Bobby Helms | Top 100 + Hot 100 |
 | Adele | Top 100 |
 | Beyoncé | Top 100 |
-| Fuerza Regida | Top 100 |
 | Post Malone | Top 100 |
+| Fuerza Regida | Top 100 |
 | Arctic Monkeys | Top 100 |
 | Dean Martin | Top 100 + Hot 100 |
-| Shreya Ghoshal | Top 100 |
 | sombr | Top 100 |
-| The Ronettes | Top 100 + Hot 100 |
+| Shreya Ghoshal | Top 100 |
 | Doja Cat | Top 100 |
+| The Ronettes | Top 100 + Hot 100 |
 | Sean Paul | Top 100 |
 | Miley Cyrus | Top 100 |
 | Justin Timberlake | Top 100 |
 | Shawn Mendes | Top 100 |
-| Sam Smith | Top 100 |
 | Arijit Singh | Top 100 |
+| Sam Smith | Top 100 |
 | Chris Brown | Top 100 |
 | Rauw Alejandro | Top 100 |
-| Andy Williams | Top 100 + Hot 100 |
 | Alicia Keys | Top 100 |
+| Andy Williams | Top 100 + Hot 100 |
 | Halsey | Top 100 |
 | JAŸ-Z | Top 100 |
-| Linkin Park | Top 100 |
-| José Feliciano | Top 100 + Hot 100 |
 | Imagine Dragons | Top 100 |
-| Ozuna | Top 100 |
+| Linkin Park | Top 100 |
 | Don Toliver | Top 100 + Hot 100 |
+| Ozuna | Top 100 |
+| José Feliciano | Top 100 + Hot 100 |
+| Zara Larsson | Top 100 |
 | Anuel AA | Top 100 |
 | Nat King Cole | Top 100 + Hot 100 |
-| Zara Larsson | Top 100 |
+| Ellie Goulding | Top 100 |
 | Future | Top 100 |
 | John Lennon | Top 100 |
-| Ellie Goulding | Top 100 |
-| Pritam | Top 100 |
-| Eagles | Top 100 + Hot 100 |
 | Tate McRae | Top 100 + Hot 100 |
+| Pritam | Top 100 |
 | Madonna | Top 100 |
+| Eagles | Top 100 + Hot 100 |
 | Khalid | Top 100 |
 | Marshmello | Top 100 |
+| USHER | Top 100 |
+| The Chainsmokers | Top 100 |
 | Maluma | Top 100 |
 | The Neighbourhood | Top 100 |
-| The Chainsmokers | Top 100 |
-| USHER | Top 100 |
 | Elvis Presley | Top 100 + Hot 100 |
-| Charlie Puth | Top 100 |
 | JENNIE | Top 100 |
+| Charlie Puth | Top 100 |
 | Camila Cabello | Top 100 |
-| Lil Wayne | Top 100 |
 | P!nk | Top 100 |
-| Radiohead | Top 100 |
-| OneRepublic | Top 100 |
+| Lil Wayne | Top 100 |
 | SIENNA SPIRO | Top 100 + Hot 100 |
 | Fleetwood Mac | Top 100 |
+| OneRepublic | Top 100 |
+| Kesha | Top 100 |
 | Burl Ives | Hot 100 |
 | Darlene Love | Hot 100 |
 | Chuck Berry | Hot 100 |
